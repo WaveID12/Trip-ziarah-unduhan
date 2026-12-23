@@ -1,0 +1,13 @@
+{
+    "versi": "1.16.1",
+    "kecil": {
+        "berkas": "ziarah-1.16.1-kecil.kunci",
+        "ukuran": 22103555,
+        "sha256": "d4cc4f1ebdd64922322bbe77cccb38d3ec91a4c4c21ead63736083a922651545"
+    },
+    "lengkap": {
+        "berkas": "ziarah-1.16.1.kunci",
+        "ukuran": 40127949,
+        "sha256": "3217a07b603231fbd90717dd601f5f0865547b5005bb638b09377378cab82200"
+    }
+}
